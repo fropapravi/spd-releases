@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.8", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/minimal/minimal.apk", "notes": "Fix Play Protect block: use screen-lock permission instead of Accessibility"}
+{"versionCode": 22, "versionName": "1.22", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/minimal/minimal.apk", "notes": "Focus mode: locked to home apps, exit only with your code"}
