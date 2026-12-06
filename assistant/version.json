@@ -1,1 +1,1 @@
-{"versionCode": 45, "versionName": "1.45", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Stop crash on AI questions with custom voice (never hold AI brain and voice model in memory together); show why the app last stopped"}
+{"versionCode": 46, "versionName": "1.46", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Release mic: notification button and 'stop listening' voice command so other apps can use the mic; Listen button turns it back on"}
