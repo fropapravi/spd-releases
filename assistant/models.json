@@ -1,0 +1,6 @@
+{
+  "stt": {"version": 1, "name": "Speech (English)", "url": "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip"},
+  "spk": {"version": 1, "name": "Voice lock model", "url": "https://alphacephei.com/vosk/models/vosk-model-spk-0.4.zip"},
+  "llm": {"version": 1, "name": "AI brain (Qwen 2.5 1.5B)", "size": 1625493432, "format": "chatml",
+          "url": "https://huggingface.co/litert-community/Qwen2.5-1.5B-Instruct/resolve/main/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv1280.task"}
+}
