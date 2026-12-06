@@ -1,1 +1,1 @@
-{"versionCode": 36, "versionName": "1.36", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Claude as online brain (API key in settings), Claude-style offline persona; treat misheard 'hey' (eight/hay) as wake word"}
+{"versionCode": 37, "versionName": "1.37", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Understand speech much better with the phone's Google speech engine (on-device when available); About me personal profile for the AI"}
