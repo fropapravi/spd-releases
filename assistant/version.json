@@ -1,1 +1,1 @@
-{"versionCode": 43, "versionName": "1.43", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Speed: no GPU start-up and no preloading the AI brain while listening (was slowing the phone)"}
+{"versionCode": 44, "versionName": "1.44", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Fix custom voice: native callback needs invoke(float[]) Integer signature"}
