@@ -1,1 +1,1 @@
-{"versionCode": 44, "versionName": "1.44", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Fix custom voice: native callback needs invoke(float[]) Integer signature"}
+{"versionCode": 45, "versionName": "1.45", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Stop crash on AI questions with custom voice (never hold AI brain and voice model in memory together); show why the app last stopped"}
