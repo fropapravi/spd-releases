@@ -1,1 +1,1 @@
-{"versionCode": 42, "versionName": "1.42", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Test custom voice button that shows download state or the exact error"}
+{"versionCode": 43, "versionName": "1.43", "url": "https://raw.githubusercontent.com/fropapravi/spd-releases/main/assistant/assist.apk", "notes": "Speed: no GPU start-up and no preloading the AI brain while listening (was slowing the phone)"}
